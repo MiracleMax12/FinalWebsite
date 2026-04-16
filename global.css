@@ -1,0 +1,354 @@
+/* Max's CSS File */
+
+
+h1, h2, h3 {font-family: "Times new roman", garamond, serif;
+
+	font-weight: normal; }
+
+body, html {
+
+ 	height: 100%;
+
+ 	margin: 0;
+
+	font-family: Arial, Helvetica, sans-serif; }
+
+
+.hero-image { /* Copy this and rename to give new pages unique header images */
+  
+  	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/sacre.jpg");
+ 
+	height: 50%;
+ 
+ 	background-position: center;
+ 
+ 	background-repeat: no-repeat;
+ 
+ 	background-size: cover;
+ 
+ 	position: relative; }
+
+
+.hero-text { /* Every header image can use this for text though, just enter the text in the page itself */
+ 
+	text-align: center;
+  
+	position: absolute;
+  
+	top: 50%;
+  
+	left: 50%;
+  
+	transform: translate(-50%, -50%);
+  
+	color: white; }
+
+.cookie-image {
+  
+  	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/cookies.jpg");
+ 
+	height: 50%;
+ 
+ 	background-position: center;
+ 
+ 	background-repeat: no-repeat;
+ 
+ 	background-size: cover;
+ 
+ 	position: relative; }
+
+.snail-image {
+  
+  	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/snail.jpg");
+ 
+	height: 50%;
+ 
+ 	background-position: center;
+ 
+ 	background-repeat: no-repeat;
+ 
+ 	background-size: cover;
+ 
+ 	position: relative; }
+
+.recipe-image {
+  
+  	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/ramen.jpg");
+ 
+	height: 50%;
+ 
+ 	background-position: center;
+ 
+ 	background-repeat: no-repeat;
+ 
+ 	background-size: cover;
+ 
+ 	position: relative; }
+
+.about-image {
+  
+  	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/poppycut2.jpg");
+ 
+	height: 50%;
+ 
+ 	background-position: center;
+ 
+ 	background-repeat: no-repeat;
+ 
+ 	background-size: cover;
+ 
+ 	position: relative; }
+
+
+body { /* Settings for standard text */
+
+	font-family: times new roman, sans-serif; 
+
+	font-size: 25px;
+
+	line-height: 1.3;
+
+	margin: 0px;
+
+	padding: 0px;
+
+	background: white url(images/bgbeige.png) ; }
+
+
+h1 { 
+
+	font-size: 160%; }
+
+h2 { 
+
+	font-size: 130%; }
+
+h3 { 
+
+	font-size: 120%; }
+
+h4 {
+
+	font-size: 110%; }
+
+p, h1, h2, ol, ul {
+
+	margin-top: 0px;
+
+	margin-bottom: 1px; }
+
+ol {
+
+	padding-left:10px;
+
+	margin-left: 30px; }
+
+img {
+	float: right;
+	
+	padding: 4px;
+
+	background-color: black; }
+
+.icon { /* This class is for images attached to recipes in the list */
+	float: left;
+	
+	padding: 4px; }
+
+a {
+
+	color: darkred;
+
+	font-weight: bold;
+
+	font-size: 25px;
+
+	text-decoration: none;
+
+	border-bottom: 1px solid #898989;
+
+	padding-bottom: 1px; }
+
+footer a {
+
+	color: white;
+
+	font-weight: bold;
+
+	text-decoration: none;
+
+	border-bottom: 1px solid #898989;
+
+	padding-bottom: 1px; }
+
+nav a:visited { 
+
+	color: white; }
+
+a:visited { 
+
+	color: darkred; }
+
+a:hover, a:focus, a:active { 
+	
+	background-color: #fff5e8; color: white; border-bottom-color: #fdebcf; }
+
+div#main { /* Div for webpage body */
+
+	width: 1000px;
+
+	margin-left:auto;
+
+	margin-right: auto;
+
+	margin-top: 10px;
+
+	margin-bottom: 10px;
+
+	background-color: beige;
+
+	background-repeat: repeat-y;
+
+	background-repeat: repeat-x;
+
+	background-position: left top;
+
+	background-attachment: scroll;
+
+	 }
+
+
+
+header {
+
+	height: 90px;
+
+	margin: 20px; }
+
+header h1, header p {
+
+	color: white;
+
+	position: relative;
+
+	left: 275px;
+
+	top: 20px; }
+
+header {
+
+	background: white url(images/bgbrown.png) ; }
+
+
+footer {clear: both;
+	
+	padding: 10px; 
+
+	font-size: 75%;
+
+	height:1%;
+
+	background-color: darkred;
+
+	color: white;
+
+	border-top: 2px dotted #464646; }
+
+footer a:visited { /* This is so that links in the footer don't disappear once they're clicked. */
+	
+	color: white; }
+
+nav { /* These three sections are for the bar at the top of the site */
+ 	list-style-type: none;
+
+	position: fixed;
+
+	top: 0px;
+
+	width: 99999px;
+
+	right: 0px;
+  
+	margin: 0px;
+  
+	padding: 0px;
+  
+	overflow-x: visible;
+  
+	background-color: darkred; }
+
+nav li {
+ 	float: right;
+
+	list-style-type: none; }
+
+nav li a {
+  
+	display: block;
+
+	position: relative;
+
+	top: 0px;
+  
+	color: white;
+  
+	text-align: center;
+  
+	padding: 14px 80px;
+  
+	text-decoration: none; }
+
+nav li a:hover {
+  
+	background-color: #111111; }
+
+div#ingredients  { /* Put ingredients in this div */
+
+	width: 1000px;
+
+	margin-left:auto;
+
+	margin-right: auto;
+
+	margin-top: 10px;
+
+	margin-bottom: 10px;
+
+	background-color: beige;
+
+	background-repeat: repeat-y;
+
+	background-repeat: repeat-x;
+
+	background-position: left top;
+
+	background-attachment: scroll;
+
+	line-height: 2.0; }
+
+div#instructions  { /* Put instructions in this div */
+
+	width: 1000px;
+
+	margin-left:auto;
+
+	margin-right: auto;
+
+	margin-top: 10px;
+
+	margin-bottom: 10px;
+
+	background-color: beige;
+
+	background-repeat: repeat-y;
+
+	background-repeat: repeat-x;
+
+	background-position: left top;
+
+	background-attachment: scroll; 
+
+	line-height: 2.0; }
+
+
+
